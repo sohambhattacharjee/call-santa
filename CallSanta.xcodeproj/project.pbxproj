@@ -1,0 +1,49 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 56;
+	objects = {
+		000000000000000000000014 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Concert.swift"; sourceTree = "<group>"; };
+		000000000000000000000028 = { isa = PBXBuildFile; fileRef = 000000000000000000000014; };
+		000000000000000000000015 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "VoiceInput.swift"; sourceTree = "<group>"; };
+		000000000000000000000029 = { isa = PBXBuildFile; fileRef = 000000000000000000000015; };
+		000000000000000000000016 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Call.swift"; sourceTree = "<group>"; };
+		00000000000000000000002A = { isa = PBXBuildFile; fileRef = 000000000000000000000016; };
+		000000000000000000000017 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Workshop.swift"; sourceTree = "<group>"; };
+		00000000000000000000002B = { isa = PBXBuildFile; fileRef = 000000000000000000000017; };
+		000000000000000000000018 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "CallSantaApp.swift"; sourceTree = "<group>"; };
+		00000000000000000000002C = { isa = PBXBuildFile; fileRef = 000000000000000000000018; };
+		000000000000000000000019 = { isa = PBXFileReference; lastKnownFileType = folder; path = "Media"; sourceTree = "<group>"; };
+		00000000000000000000002D = { isa = PBXBuildFile; fileRef = 000000000000000000000019; };
+		00000000000000000000001A = { isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Assets.xcassets"; sourceTree = "<group>"; };
+		00000000000000000000002E = { isa = PBXBuildFile; fileRef = 00000000000000000000001A; };
+		00000000000000000000001B = { isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Info.plist"; sourceTree = "<group>"; };
+		00000000000000000000001C = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "CallTests.swift"; sourceTree = "<group>"; };
+		000000000000000000000030 = { isa = PBXBuildFile; fileRef = 00000000000000000000001C; };
+		00000000000000000000003C = { isa = PBXFileReference; explicitFileType = wrapper.application; path = CallSanta.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		00000000000000000000003D = { isa = PBXFileReference; explicitFileType = wrapper.cfbundle; path = CallSantaUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		000000000000000000000002 = { isa = PBXGroup; children = (000000000000000000000003, 000000000000000000000004, 000000000000000000000005);  sourceTree = "<group>"; };
+		000000000000000000000003 = { isa = PBXGroup; children = (000000000000000000000014, 000000000000000000000015, 000000000000000000000016, 000000000000000000000017, 000000000000000000000018, 000000000000000000000019, 00000000000000000000001A, 00000000000000000000001B); path = App; sourceTree = "<group>"; };
+		000000000000000000000004 = { isa = PBXGroup; children = (00000000000000000000001C); path = UITests; sourceTree = "<group>"; };
+		000000000000000000000005 = { isa = PBXGroup; children = (00000000000000000000003C, 00000000000000000000003D); name = Products; sourceTree = "<group>"; };
+		00000000000000000000000A = { isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (000000000000000000000028, 000000000000000000000029, 00000000000000000000002A, 00000000000000000000002B, 00000000000000000000002C); runOnlyForDeploymentPostprocessing = 0; };
+		00000000000000000000000B = { isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (00000000000000000000002D, 00000000000000000000002E); runOnlyForDeploymentPostprocessing = 0; };
+		00000000000000000000000C = { isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (000000000000000000000030); runOnlyForDeploymentPostprocessing = 0; };
+		000000000000000000000006 = { isa = PBXNativeTarget; buildConfigurationList = 000000000000000000000046; buildPhases = (00000000000000000000000A, 00000000000000000000000B); buildRules = (); dependencies = (); name = CallSanta; productName = CallSanta; productReference = 00000000000000000000003C; productType = "com.apple.product-type.application"; };
+		000000000000000000000007 = { isa = PBXNativeTarget; buildConfigurationList = 000000000000000000000047; buildPhases = (00000000000000000000000C); buildRules = (); dependencies = (00000000000000000000000D); name = CallSantaUITests; productName = CallSantaUITests; productReference = 00000000000000000000003D; productType = "com.apple.product-type.bundle.ui-testing"; };
+		00000000000000000000000D = { isa = PBXTargetDependency; target = 000000000000000000000006; targetProxy = 00000000000000000000000E; };
+		00000000000000000000000E = { isa = PBXContainerItemProxy; containerPortal = 000000000000000000000001; proxyType = 1; remoteGlobalIDString = 000000000000000000000006; remoteInfo = CallSanta; };
+		000000000000000000000046 = { isa = XCConfigurationList; buildConfigurations = (000000000000000000000050, 000000000000000000000051); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		000000000000000000000050 = { isa = XCBuildConfiguration; name = Debug; buildSettings = { PRODUCT_BUNDLE_IDENTIFIER = org.callsanta.family; PRODUCT_NAME = CallSanta; INFOPLIST_FILE = App/Info.plist; ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;  }; };
+		000000000000000000000051 = { isa = XCBuildConfiguration; name = Release; buildSettings = { PRODUCT_BUNDLE_IDENTIFIER = org.callsanta.family; PRODUCT_NAME = CallSanta; INFOPLIST_FILE = App/Info.plist; ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;  }; };
+		000000000000000000000047 = { isa = XCConfigurationList; buildConfigurations = (000000000000000000000052, 000000000000000000000053); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		000000000000000000000052 = { isa = XCBuildConfiguration; name = Debug; buildSettings = { PRODUCT_BUNDLE_IDENTIFIER = org.callsanta.family.tests; GENERATE_INFOPLIST_FILE = YES; TEST_TARGET_NAME = CallSanta; PRODUCT_NAME = CallSantaUITests;  }; };
+		000000000000000000000053 = { isa = XCBuildConfiguration; name = Release; buildSettings = { PRODUCT_BUNDLE_IDENTIFIER = org.callsanta.family.tests; GENERATE_INFOPLIST_FILE = YES; TEST_TARGET_NAME = CallSanta; PRODUCT_NAME = CallSantaUITests;  }; };
+		000000000000000000000048 = { isa = XCConfigurationList; buildConfigurations = (000000000000000000000054, 000000000000000000000055); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		000000000000000000000054 = { isa = XCBuildConfiguration; name = Debug; buildSettings = { SDKROOT = iphoneos; IPHONEOS_DEPLOYMENT_TARGET = 16.0; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2"; SUPPORTED_PLATFORMS = "iphoneos iphonesimulator"; CLANG_ENABLE_MODULES = YES; CODE_SIGN_STYLE = Automatic; SWIFT_OPTIMIZATION_LEVEL = "-Onone"; SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG; DEBUG_INFORMATION_FORMAT = dwarf; }; };
+		000000000000000000000055 = { isa = XCBuildConfiguration; name = Release; buildSettings = { SDKROOT = iphoneos; IPHONEOS_DEPLOYMENT_TARGET = 16.0; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2"; SUPPORTED_PLATFORMS = "iphoneos iphonesimulator"; CLANG_ENABLE_MODULES = YES; CODE_SIGN_STYLE = Automatic;  }; };
+		000000000000000000000001 = { isa = PBXProject; attributes = { LastUpgradeCheck = 1600; TargetAttributes = { 000000000000000000000007 = { TestTargetID = 000000000000000000000006; }; }; }; buildConfigurationList = 000000000000000000000048; compatibilityVersion = "Xcode 14.0"; developmentRegion = en; knownRegions = (en, Base); mainGroup = 000000000000000000000002; productRefGroup = 000000000000000000000005; projectDirPath = ""; projectRoot = ""; targets = (000000000000000000000006, 000000000000000000000007); };
+	};
+	rootObject = 000000000000000000000001;
+}

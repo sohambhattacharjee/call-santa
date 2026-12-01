@@ -1,0 +1,20 @@
+name: Call Santa
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  family-build:
+    name: iOS build and content checks
+    runs-on: macos-15
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check choice matching, replay and recordings
+        run: |
+          swiftc App/Concert.swift Checks/main.swift -o "$RUNNER_TEMP/concert-checks"
+          "$RUNNER_TEMP/concert-checks"
+          python3 Checks/media.py
+      - name: Build the app and its UI tests
+        run: xcodebuild -project CallSanta.xcodeproj -scheme CallSanta -configuration Debug -destination 'generic/platform=iOS Simulator' CODE_SIGNING_ALLOWED=NO build-for-testing
+      - name: Build the family release
+        run: xcodebuild -project CallSanta.xcodeproj -scheme CallSanta -configuration Release -destination 'generic/platform=iOS' CODE_SIGNING_ALLOWED=NO build

@@ -1,0 +1,199 @@
+{
+  "lines": {
+    "elf": "North Pole switchboard! Pip speaking. Oh, you're just in time. Santa! Someone's on the bell phone for you!",
+    "hello": "Ho, ho, ho! Hello there. Pip and I are putting on a Christmas concert. Help me make a tune? I have three little questions for you.",
+    "again": "That was merry! Want to help me with another one?",
+    "next": "Wonderful! Let's try a new tune.",
+    "bye": "Thanks for making music with us. Merry Christmas, and good night from the North Pole!"
+  },
+  "questions": [
+    {
+      "id": "lights",
+      "text": "Which lights should we hang, stars or lanterns?",
+      "choices": [
+        "Stars",
+        "Lanterns"
+      ],
+      "words": [
+        [
+          "star",
+          "stars"
+        ],
+        [
+          "lantern",
+          "lanterns"
+        ]
+      ]
+    },
+    {
+      "id": "ride",
+      "text": "How shall we get to the concert, by sled or by train?",
+      "choices": [
+        "Sled",
+        "Train"
+      ],
+      "words": [
+        [
+          "sled",
+          "sleigh"
+        ],
+        [
+          "train",
+          "rail"
+        ]
+      ]
+    },
+    {
+      "id": "snack",
+      "text": "What should Pip bring for a snack, cookies or candy canes?",
+      "choices": [
+        "Cookies",
+        "Candy canes"
+      ],
+      "words": [
+        [
+          "cookies",
+          "cookie"
+        ],
+        [
+          "candy",
+          "canes",
+          "cane"
+        ]
+      ]
+    },
+    {
+      "id": "beat",
+      "text": "Should we start with a clap or a stomp?",
+      "choices": [
+        "Clap",
+        "Stomp"
+      ],
+      "words": [
+        [
+          "clap",
+          "clapping"
+        ],
+        [
+          "stomp",
+          "stomping"
+        ]
+      ]
+    },
+    {
+      "id": "dance",
+      "text": "How should the elves dance, a hop or a twirl?",
+      "choices": [
+        "Hop",
+        "Twirl"
+      ],
+      "words": [
+        [
+          "hop",
+          "hopping"
+        ],
+        [
+          "twirl",
+          "spin"
+        ]
+      ]
+    },
+    {
+      "id": "bell",
+      "text": "Should Pip ring a tiny bell or a giant gong?",
+      "choices": [
+        "Tiny bell",
+        "Giant gong"
+      ],
+      "words": [
+        [
+          "tiny",
+          "bell"
+        ],
+        [
+          "giant",
+          "gong"
+        ]
+      ]
+    },
+    {
+      "id": "weather",
+      "text": "Outside our window, is it snowing or sparkling with stars?",
+      "choices": [
+        "Snow",
+        "Stars"
+      ],
+      "words": [
+        [
+          "snow",
+          "snowing"
+        ],
+        [
+          "stars",
+          "sparkling"
+        ]
+      ]
+    },
+    {
+      "id": "color",
+      "text": "What color should our stage curtain be, red or gold?",
+      "choices": [
+        "Red",
+        "Gold"
+      ],
+      "words": [
+        [
+          "red"
+        ],
+        [
+          "gold",
+          "golden"
+        ]
+      ]
+    },
+    {
+      "id": "guest",
+      "text": "Who gets the front row, the penguins or the reindeer?",
+      "choices": [
+        "Penguins",
+        "Reindeer"
+      ],
+      "words": [
+        [
+          "penguin",
+          "penguins"
+        ],
+        [
+          "reindeer",
+          "deer"
+        ]
+      ]
+    }
+  ],
+  "songs": [
+    {
+      "id": "bells",
+      "title": "Jingle Bells",
+      "style": "Hip-hop",
+      "intro": "Pip, take it away! Give those jingle bells a bouncing beat!"
+    },
+    {
+      "id": "halls",
+      "title": "Deck the Halls",
+      "style": "Techno",
+      "intro": "Pip! Switch on the synth. Let's deck these halls with a little North Pole techno!"
+    },
+    {
+      "id": "noel",
+      "title": "The First Noel",
+      "style": "Country",
+      "intro": "Pick up your strings, Pip. Play us a little country Christmas!"
+    },
+    {
+      "id": "tree",
+      "title": "O Christmas Tree",
+      "style": "Swing",
+      "intro": "Pip, the tree is all lit up. Give us that swinging Christmas tune!"
+    }
+  ]
+}
