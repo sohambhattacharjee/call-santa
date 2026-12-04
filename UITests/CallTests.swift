@@ -7,6 +7,7 @@ final class CallTests: XCTestCase {
         app.launch()
         app.buttons["Call Santa"].tap()
         XCTAssertTrue(app.staticTexts["Pip the elf"].waitForExistence(timeout: 10))
+        XCTAssertTrue(app.staticTexts["Santa"].waitForExistence(timeout: 25))
         for number in 1...3 {
             XCTAssertTrue(app.staticTexts["Santa · \(number) of 3"].waitForExistence(timeout: 35))
             app.buttons["answer-1"].tap()
