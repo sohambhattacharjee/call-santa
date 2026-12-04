@@ -17,4 +17,8 @@ xcodebuild -scheme CallSanta -configuration Release -destination 'generic/platfo
 
 For the UI walkthrough select a simulator in Xcode and choose **Product → Test**. It starts a call using taps, completes all three choices, waits for the song, accepts another round and hangs up. For changes to voice input, also try the app on a physical device in airplane mode with microphone access granted and denied. Say each choice after the question, and try a tap while Santa is speaking.
 
-Include which checks you ran and any device behavior you could not verify in your PR. The main branch requires a pull request, resolved conversations and the **iOS build and content checks** CI job. The maintainer can merge a passing PR without a second maintainer's approval.
+Include which checks you ran and any device behavior you could not verify in your PR.
+
+## Merging into main
+
+Every change to `main` goes through a pull request, including changes from administrators. Bring your branch up to date with `main`, resolve review conversations and wait for GitHub Actions to pass **iOS build and content checks**. The sole maintainer can then merge the pull request. GitHub blocks force pushes to `main` and deletion of the branch.
