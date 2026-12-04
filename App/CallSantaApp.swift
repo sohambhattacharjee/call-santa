@@ -41,7 +41,7 @@ struct PhoneView: View {
                     VStack(alignment: .leading, spacing: 18) {
                         Text("Pip and Santa are fictional characters with prerecorded, AI-generated voices. Their calls play offline. Spoken choices are recognized only on this device and disappear after the call. You can tap every answer.")
                         Text("Music and voices").font(.headline)
-                        Text("Recordings by Call Santa contributors, licensed under Creative Commons Attribution 4.0 (creativecommons.org/licenses/by/4.0). Voices were generated with Piper and Rhasspy’s LibriTTS-R medium model, using the CC BY 4.0 LibriTTS-R dataset by Kohei Saeki and collaborators.")
+                        Text("Recordings by Call Santa contributors, licensed under Creative Commons Attribution 4.0 (creativecommons.org/licenses/by/4.0). Pip and Santa were recorded with Qwen3-TTS CustomVoice. Pip uses Aiden and Santa uses Uncle_Fu.")
                         Text("The band plays original arrangements of Jingle Bells, Deck the Halls, The First Noel and O Christmas Tree.")
                     }.padding()
                 }.navigationTitle("About the call")

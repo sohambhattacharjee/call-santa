@@ -19,7 +19,7 @@ The four fixed instrumental recordings are *Jingle Bells* (hip-hop), *Deck the H
 
 ## Audio and privacy
 
-Pip and Santa speak prerecorded, AI-generated English dialogue. The voices and music ship with the app. The app works offline after installation and uses Apple's recognizer only when on-device recognition is available. Microphone input and recognized choices are used in memory for the current turn or round. Hanging up or backgrounding the app clears the call state. There are no accounts, analytics, network services, or saved call histories.
+Pip answers in a bright elf voice and hands the receiver to Santa. Santa’s deeper voice carries through the questions, introductions and encore. Both character performances are prerecorded, AI-generated English dialogue. The voices and music ship with the app. The app works offline after installation and uses Apple's recognizer only when on-device recognition is available. Microphone input and recognized choices are used in memory for the current turn or round. Hanging up or backgrounding the app clears the call state. There are no accounts, analytics, network services, or saved call histories.
 
 ## Development
 
